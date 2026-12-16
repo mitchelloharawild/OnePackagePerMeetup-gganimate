@@ -18,7 +18,8 @@ pagetitle: "gganimate - animating ggplot2's grammar of graphics"
 citation:
   event-title: "Tunis R User Group"
   event-place: "Online"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: OnePackagePerMeetup-gganimate
 ---
 class: inverse
